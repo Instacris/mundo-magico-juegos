@@ -1,0 +1,53 @@
+==========================================================
+  CÓMO AGREGAR DIBUJOS REALISTAS PARA COLOREAR
+==========================================================
+
+El juego puede usar láminas de colorear REALISTAS (no solo las
+figuras dibujadas a mano). Solo tienes que poner archivos de imagen
+en esta carpeta y anotarlos en "js/data.js".
+
+----------------------------------------------------------
+1) QUÉ IMAGEN SIRVE
+----------------------------------------------------------
+- Formato: PNG, JPG o SVG.
+- Debe ser una lámina "para colorear": LÍNEAS NEGRAS sobre
+  FONDO BLANCO (sin colores rellenos).
+- Las líneas deben estar bien cerradas (sin huecos) para que el
+  bote de pintura no se "escape".
+- Cuadrada queda mejor (por ejemplo 800x800), pero no es obligatorio.
+
+----------------------------------------------------------
+2) DÓNDE CONSEGUIRLAS GRATIS Y LEGALES (dominio público / CC0)
+----------------------------------------------------------
+Estas fuentes permiten usar las imágenes incluso en apps:
+  - https://freesvg.org           (SVG de dominio público)
+  - https://openclipart.org       (dibujos de dominio público)
+  - https://publicdomainvectors.org
+  - https://www.rawpixel.com/public-domain  (busca "coloring page")
+
+EVITA bajar imágenes de Google Imágenes o Pinterest: casi todas
+tienen derechos de autor y NO se pueden publicar en una app.
+
+Otra opción: pedirle a un diseñador, o generar las láminas con una
+IA de imágenes (pídele "coloring book line art, black outlines,
+white background").
+
+----------------------------------------------------------
+3) CÓMO AGREGARLAS AL JUEGO
+----------------------------------------------------------
+a) Copia el archivo aquí, por ejemplo:  dibujos/leon.png
+b) Abre  js/data.js  y dentro de la categoría que quieras añade:
+
+      { id: "leon", name: "León", src: "dibujos/leon.png" },
+
+   (En vez de "svg:" usas "src:" con la ruta del archivo.)
+c) ¡Listo! Aparecerá en esa categoría.
+
+----------------------------------------------------------
+IMPORTANTE
+----------------------------------------------------------
+Las láminas de archivo se ven y se pintan bien cuando el juego corre
+en un servidor o ya empaquetado como app (que es el objetivo final).
+Si solo haces doble clic en index.html, el navegador a veces bloquea
+leer la imagen; en ese caso, las figuras SVG hechas a mano sí
+funcionan igual.
